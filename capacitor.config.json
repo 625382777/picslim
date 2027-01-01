@@ -1,0 +1,8 @@
+{
+  "appId": "com.luckstone.picslim",
+  "appName": "PicSlim",
+  "webDir": "dist",
+  "ios": {
+    "contentInset": "never"
+  }
+}
